@@ -1,0 +1,2 @@
+Input file: example.txt
+Number of lines: 4
